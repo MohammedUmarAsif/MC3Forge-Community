@@ -1,5 +1,11 @@
 # Changelog
 
+## Documentation and V2 development preview — 30 November 2026
+
+- Refreshed the synthetic V2 equipment screenshot with selected and unread rows and sample core stats.
+- Added [research methods, measured results and limits](docs/RESEARCH.md), plus links to the public source checks.
+- The current downloadable build remains the v0.1.1 developer source preview.
+
 ## v0.1.1-preview — 17 November 2026
 
 Fix Linux source-CI type checking of Windows-only profile locks. The portable gameplay launcher remains Windows-only and now reports that explicitly. Hosted CI exposed this after the first public tag; its history is preserved, and this patch supersedes it.

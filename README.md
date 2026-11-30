@@ -6,7 +6,7 @@ MC3Forge is an independent loot and equipment project for the PS2 version of **M
 
 ![MC3Forge v2 development preview showing a selected Exotic engine, an unread rare part, six affixes, and controller prompts](docs/images/equipment-v2-development.png)
 
-*V2 development preview rendered offline using synthetic items. It shows the current UI direction, including unread and selected rows, fixed detail cards, and centered controller prompts.*
+*V2 development preview rendered offline using synthetic items. The render shows the V2 equipment layout, including selected and unread rows, fixed detail cards, and centered controller prompts. The displayed stats are sample values.*
 
 ## Get started
 
@@ -15,6 +15,7 @@ MC3Forge is an independent loot and equipment project for the PS2 version of **M
 | Download the source preview | [v0.1.1 developer preview](https://github.com/MohammedUmarAsif/MC3Forge-Community/releases/tag/v0.1.1-preview) |
 | Check what runs on my setup | [Installation and compatibility](docs/INSTALL.md) |
 | Build or contribute | [Build the runtime](docs/BUILD.md) · [Architecture](docs/ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) |
+| Read the research | [Methods, measured results, and literature](docs/RESEARCH.md) |
 | See what was tested | [Testing](docs/TESTING.md) · [Performance and limits](docs/PERFORMANCE.md) |
 
 The public download contains source and developer tools. It requires a compatible custom PCSX2 build and your own supported game, BIOS, and VIP inputs. V2 is in development. Its screenshot above is a preview, and there is no v2 player package yet.
@@ -28,4 +29,4 @@ The public download contains source and developer tools. It requires a compatibl
 
 The [original source preview screenshot](docs/images/equipment-preview.png) shows the interface that ships in the developer preview. Follow the [controls and testing guide](docs/TESTING.md) for that build.
 
-MC3Forge is developed with AI assistance. Original code is [GPL-3.0-or-later](LICENSE). See [credits and compatibility](docs/CREDITS.md) for VIP, PCSX2, Dear ImGui, and community work. The v2 preview uses original panel design and text rendered with Rajdhani and Font Awesome.
+The project owner leads game design and drives playtests. AI assists with implementation, analysis and documentation. Original code is [GPL-3.0-or-later](LICENSE). See [credits and compatibility](docs/CREDITS.md) for VIP, PCSX2, Dear ImGui, and community work. The v2 preview uses original panel design and text rendered with Rajdhani and Font Awesome.
