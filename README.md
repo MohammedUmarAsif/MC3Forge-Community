@@ -20,6 +20,15 @@ MC3Forge is an independent loot and equipment project for the PS2 version of **M
 
 The public download contains source and developer tools. It requires a compatible custom PCSX2 build and your own supported game, BIOS, and VIP inputs. V2 is in development. Its screenshot above is a preview, and there is no v2 player package yet.
 
+## Development status: 25 December 2026
+
+The public download is still the **v0.1.1 source preview** for the setup above. Newer car and map experiments on VIP 2.0-C are **not included**.
+
+- **Cars:** A replacement hood was confirmed in the shop. Additional Class A body parts are development candidates; a new car has not been confirmed through preview, drive and save.
+- **Maps:** A player drove a ramp onto one supported roof. Nearby surfaces and traffic did not consistently behave the same way. A separate race-only bridge is in development; no connected-city release is available.
+
+No new installation, save migration or emulator setting is required for the public preview.
+
 ## What the public preview includes
 
 - Race rewards, saved equipment, eight part slots, and additive Power.
