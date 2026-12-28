@@ -20,14 +20,23 @@ MC3Forge is an independent loot and equipment project for the PS2 version of **M
 
 The public download contains source and developer tools. It requires a compatible custom PCSX2 build and your own supported game, BIOS, and VIP inputs. V2 is in development. Its screenshot above is a preview, and there is no v2 player package yet.
 
-## Development status: 25 December 2026
+## Development status: 29 December 2026
 
-The public download is still the **v0.1.1 source preview** for the setup above. Newer car and map experiments on VIP 2.0-C are **not included**.
+The public download is still the **v0.1.1 source preview** for the setup above. The separate Gold Experience experiments target VIP 2.0-C and are **not included in this download**.
 
-- **Cars:** A replacement hood was confirmed in the shop. Additional Class A body parts are development candidates; a new car has not been confirmed through preview, drive and save.
-- **Maps:** A player drove a ramp onto one supported roof. Nearby surfaces and traffic did not consistently behave the same way. A separate race-only bridge is in development; no connected-city release is available.
+- **Career:** A new additive rival appeared naturally, led the player to its race and started the event. Full named-rival victory, its special reward and end-to-end progression are still being qualified.
+- **Cars:** An additive car loaded and raced; paint, wheels and carbon hood were observed. Material, trim, UV and body-part quality are unfinished. Some native modular parts appeared, but fit and selector/material behavior remain under test.
+- **Maps:** New race paths and a roof ramp were driven. Road texture visibility, widths, safe landings, traffic and performance remain release blockers. Connected-city travel is a research target, not a released feature.
+- **Authoring:** A local rival/car authoring tool is being expanded around an explicit vehicle registry, portable saved presets and validated native race recipes.
+- **Experimental PC engine:** A separate Rust driving slice is being developed for performance and mod-friendly interfaces. It is not a Midnight Club recompilation or a public standalone game.
 
-No new installation, save migration or emulator setting is required for the public preview.
+### Direction
+
+Gold Experience is intended as a distinct, optional Career expansion: equipment builds, rival-specific rewards, crafting, skill and ability progression, reusable content tools, and eventually additional New Game cycles, new races and connected-city routes. Every feature must pass a real native or standalone test appropriate to its target before release. Existing VIP content and original saves are protected.
+
+Release artifacts will remain separate from local research/exported game data. Players must supply their own legitimate compatible game, BIOS and other required inputs. Credits and applicable licenses will accompany authorized content; no unreviewed copyrighted game data or music is bundled. This is an independent fan project, not an official Rockstar or VIP release.
+
+No new installation, save migration or emulator setting is required for the existing public preview.
 
 ## What the public preview includes
 

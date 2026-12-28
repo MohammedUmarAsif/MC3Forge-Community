@@ -1,5 +1,12 @@
 # Changelog
 
+## Development status update - 29 December 2026 (documentation only)
+
+- Documented owner-confirmed additive rival encounter and car/route observations in the separate VIP 2.0-C experiments.
+- Recorded unresolved material, performance, Career reward and connected-city gates; clarified that no new playable public build is included.
+- Preserved the v0.1.1 source preview, installation requirements, and original-code license.
+
+
 ## Documentation and V2 development preview — 30 November 2026
 
 - Refreshed the synthetic V2 equipment screenshot with selected and unread rows and sample core stats.
