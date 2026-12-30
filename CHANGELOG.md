@@ -1,4 +1,12 @@
 # Changelog
+## Toward v0.2.0-preview - 30 December 2026 (development status, not a release)
+
+- Updated the original simplified Career Journal screenshot and documented first-use Forge guidance.
+- Real native Zonda spoiler choices and a Cien optional bumper category staged in one isolated fleet; real in-game fit and handling still await testing.
+- Garage Studio now has car-focused browsing, actual race class sorting and shared build workflows. In-game dynamic sorting remains unverified.
+- Matched the complete supported VIP-C input locally and rehearsed an empty own-copy layout and reversible parking. Fresh native save binding, reward and a separate-machine installer test remain gates.
+- Public download is still v0.1.1-preview. No new game package or tag.
+
 ## Gold Experience pre-V1 development checkpoint - 30 December 2026 (documentation only)
 
 - Added original Career Journal, Forge and technique feedback previews from controlled native renderer tests.
