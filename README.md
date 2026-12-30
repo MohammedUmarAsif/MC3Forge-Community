@@ -4,9 +4,9 @@
 
 MC3Forge is an independent loot and equipment project for the PS2 version of **Midnight Club 3: DUB Edition Remix** with **VIP 1.1-A**. It adds race rewards, saved parts, and an equipment menu where you can compare and tune a build.
 
-![MC3Forge v2 development preview showing a selected Exotic engine, an unread rare part, six affixes, and controller prompts](docs/images/equipment-v2-development.png)
+![MC3Forge equipment study showing a selected Exotic engine, an unread rare part, six affixes, and controller prompts](docs/images/equipment-v2-development.png)
 
-*V2 development preview rendered offline using synthetic items. The render shows the V2 equipment layout, including selected and unread rows, fixed detail cards, and centered controller prompts. The displayed stats are sample values.*
+*Equipment study rendered offline using synthetic items. The render shows the equipment layout, including selected and unread rows, fixed detail cards, and centered controller prompts. The displayed stats are sample values.*
 
 ## Get started
 
@@ -18,43 +18,35 @@ MC3Forge is an independent loot and equipment project for the PS2 version of **M
 | Read the research | [Methods, measured results, and literature](docs/RESEARCH.md) |
 | See what was tested | [Testing](docs/TESTING.md) · [Performance and limits](docs/PERFORMANCE.md) |
 
-The public download contains source and developer tools. It requires a compatible custom PCSX2 build and your own supported game, BIOS, and VIP inputs. V2 is in development. Its screenshot above is a preview, and there is no v2 player package yet.
+The public download contains source and developer tools. It requires a compatible custom PCSX2 build and your own supported game, BIOS, and VIP inputs. The screenshot above is an interface study, not the downloadable player experience.
 
-## Gold Experience: toward v0.2.0-preview (30 December 2026)
+## Gold Experience | playtest report, 30 December 2026
 
-The public download remains **v0.1.1-preview**, a source/developer preview targeting VIP 1.1-A. The current private Gold Experience native candidate targets **VIP 2.0-C**; it is **not a downloadable release or installer yet**.
+**What changed for a player:** on a fresh Career profile, the owner saved, closed the game, loaded the profile again, opened the Gold Experience menus, then raced and received parts. This was a private **VIP 2.0-C** test, not the downloadable VIP 1.1-A build.
 
-![Gold Experience Career Journal preview showing Bishop's actual earnable reward family and original rival contacts](docs/images/gold-experience-career-journal-preview.png)
-
-*Optional simplified Journal preview, rendered offline by the native UI renderer. The next action and reward are prominent; deeper requirements and odds remain available on demand. This is not a completed race or an installed update.*
-
-![Gold Experience Forge preview showing a blueprint's exact price, material requirements and rarity odds](docs/images/gold-experience-forge-preview.png)
-
-*Controlled test inventory used to show the three-column Forge view and the cost/odds before confirmation; not a player's earned inventory.*
-
-![Original graphical cues for the Earth Roar and Torque Relay techniques](docs/images/gold-experience-technique-feedback-preview.png)
-
-*Original feedback artwork, rendered by the host. Real native race performance and ability feel remain to be playtested.*
-
-### What is being qualified
-
-| Area | Latest evidence | Still required |
+| Area | What actually worked | Scope of the result |
 |---|---|---|
-| Career and Forge | Controlled native reward/fit/craft/cold-reopen tests, original contact Journal, material odds, blueprint requirements and clear first-use Forge guidance. Five interrupted paid-transaction recovery boundaries and inventory/refusal controls qualified in disposable copies. | Legitimate owner win, payout, Forge, and save/reopen; no additional custom rival retirement until stock flag capacity is safe. |
-| Cars | Owner previously loaded an additive car and raced. 145 original registry bodies in a simpler car-first local Garage. A separate disposable fleet contains Maxima, three distinct Zonda spoilers and newly opened Cien front- and rear-bumper categories; native data and launcher preflight passed. | In-game material, fit, lighting, LOD and compatible fleet tests; the new native options are staged, not gameplay-qualified. |
-| Maps and courses | Rooftop routes and ramps previously had playable sections. Ground-route package read back across nine weather variants; course editor export and isolated saved-card round-trip verified offline. | Native road visibility, traffic, collision, comparative frame time and memory; new course and city connections not installed or claimed playable. |
-| Creator tools | Local shared car presets, real class and name sorting, compatible module choices, separate verified saved-course data. Native menu focus has an isolated reversible proof; dynamic in-game sorting is still research. | Runtime integration and safe optional-package installation/rollback. |
-| Separate PC research | Independent original-code Rust and engine research are separate workstreams. | Not a released full game or recompilation. |
+| Career and Workshop | The new profile reopened with Forge and Career Journal accessible. A genuine Career race awarded parts. | This run confirms menu access and the reward, not a paid craft or a full Career playthrough. Controlled native tests separately exercised equipment, crafting, saving, and interrupted transactions. |
+| Rival encounters | Bayfront Phantom appeared during Career, led the player to the start, and the race began. | Encounter and entry confirmed; a series victory or its final reward was not demonstrated in that playtest. |
+| Cars and parts | The added Nissan Maxima appeared under its own name in the garage and raced. In separate shop tests the owner saw the carbon hood, the Murciélago splitter, and the Cobra wing. | These are visibility/function checks, not finished art: material tint and fit varied, and the Cobra wing stacked with the stock wing. |
+| Maps | The owner drove the Hillcrest rooftop route through its checkpoints and reported working guardrails. The stock mover also worked in both directions between San Diego and Atlanta. | Hillcrest remained dark, narrow and bumpy. The mover uses the normal load screen; this is not seamless travel. |
+| Local Garage Studio | Browse 145 installed VIP-C bodies, sort by class or name, inspect a car, change supported part or paint choices, and save or reimport a shared build. | A local browser tool, not a replacement for the in-game showroom. Preview, true-black paint and a saved-build round trip were checked in browser tests. |
 
-A read-only own-copy admission rehearsal matched the full supported VIP-C input tree and safely created and parked a new blank test layout; no game files or owner saves were copied. A separate fresh native test candidate now passes launcher admission checks with a new blank card and no seeded history; it still needs a real first save, cold profile binding, reward and clean reopen before distribution. The planned v0.2.0-preview should follow a genuine end-to-end stock-compatible Career pilot and a reliable own-copy installation path. We are prioritizing the complete playable reward loop over expanding an untested roster or city network.
+### Interface gallery
 
-### Direction
+![Original Career Journal test render with Bishop's contact and earnable reward](docs/images/gold-experience-career-journal-preview.png)
 
-Gold Experience is intended as a distinct, optional Career expansion: equipment builds, rival-specific rewards, crafting, skill and ability progression, reusable content tools, and eventually additional New Game cycles, new races and connected-city routes. Every feature must pass a real native or standalone test appropriate to its target before release. Existing VIP content and original saves are protected.
+*Career Journal: a controlled render of the simplified layout. The owner tested access to the Journal, not this particular optional skin.*
 
-Release artifacts will remain separate from local research/exported game data. Players must supply their own legitimate compatible game, BIOS and other required inputs. Credits and applicable licenses will accompany authorized content; no unreviewed copyrighted game data or music is bundled. This is an independent fan project, not an official Rockstar or VIP release.
+![Original Forge interface showing a selected blueprint, its cost and rarity odds](docs/images/gold-experience-forge-preview.png)
 
-No new installation, save migration or emulator setting is required for the existing public preview.
+*Forge: a controlled test inventory illustrates the cost and odds before confirmation. This is not a screenshot of the fresh profile's loot.*
+
+![Original Earth Roar and Torque Relay feedback artwork](docs/images/gold-experience-technique-feedback-preview.png)
+
+*Technique feedback: original host-rendered cues. This image is not gameplay footage or evidence of a world-space particle effect.*
+
+**Availability:** the public download is still [v0.1.1-preview](https://github.com/MohammedUmarAsif/MC3Forge-Community/releases/tag/v0.1.1-preview), a source/developer preview for VIP 1.1-A. No public VIP 2.0-C installer or new release tag accompanies this report. This independent fan project is not affiliated with Rockstar or the VIP team. Supply your own compatible game, BIOS and VIP inputs. No original game data, music or player saves are distributed here.
 
 ## What the public preview includes
 
@@ -65,4 +57,4 @@ No new installation, save migration or emulator setting is required for the exis
 
 The [original source preview screenshot](docs/images/equipment-preview.png) shows the interface that ships in the developer preview. Follow the [controls and testing guide](docs/TESTING.md) for that build.
 
-The project owner leads game design and drives playtests. AI assists with implementation, analysis and documentation. Original code is [GPL-3.0-or-later](LICENSE). See [credits and compatibility](docs/CREDITS.md) for VIP, PCSX2, Dear ImGui, and community work. The v2 preview uses original panel design and text rendered with Rajdhani and Font Awesome.
+The project owner leads game design and drives playtests. AI assists with implementation, analysis and documentation. Original code is [GPL-3.0-or-later](LICENSE). See [credits and compatibility](docs/CREDITS.md) for VIP, PCSX2, Dear ImGui, and community work. The equipment study uses original panel design and text rendered with Rajdhani and Font Awesome.

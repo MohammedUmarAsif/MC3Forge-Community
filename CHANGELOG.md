@@ -1,10 +1,18 @@
 # Changelog
-## Toward v0.2.0-preview - 30 December 2026 (development status, not a release)
+## Owner playtest report - 30 December 2026 (documentation only)
+
+- Fresh Career: the owner saved and reopened the profile, saw Forge and Career Journal and received parts from a genuine race. No paid craft is claimed from this test.
+- Bayfront Phantom led the player into a Career race; the added Maxima loaded and raced under its own garage entry.
+- Hillcrest's rooftop route and rails worked in the owner's hands. Visibility, width and bumps were still issues. Both directions of the ordinary San Diego/Atlanta mover worked.
+- Reorganized the original interface gallery and separated in-game observations from controlled renders and browser-tool checks.
+- No new download, installer, version tag or release contents.
+
+## Earlier qualification notes - 30 December 2026 (not a release)
 
 - Updated the original simplified Career Journal screenshot and documented first-use Forge guidance.
 - Real native Zonda spoiler choices and Cien optional front and rear bumper categories staged in one isolated fleet; real in-game fit and handling still await testing.
 - Garage Studio now has car-focused browsing, actual race class sorting and shared build workflows. In-game dynamic sorting remains unverified.
-- Matched the complete supported VIP-C input locally and rehearsed an empty own-copy layout and reversible parking. A separate fresh native candidate passes preflight with an empty card; live save binding, reward and a separate-machine installer test remain gates.
+- Matched the complete supported VIP-C input locally and rehearsed an empty own-copy layout and reversible parking. A separate fresh native candidate passes preflight with an empty card; first-save and reward gameplay had not yet been tested at that checkpoint.
 - Public download is still v0.1.1-preview. No new game package or tag.
 
 ## Gold Experience pre-V1 development checkpoint - 30 December 2026 (documentation only)
@@ -12,7 +20,7 @@
 - Added original Career Journal, Forge and technique feedback previews from controlled native renderer tests.
 - Documented the original-stock progression proof boundary, exactly-once paid Forge recovery and actual blueprint/rarity requirements.
 - Recorded 145-body authoring, separate Maxima/Zonda fit evidence, nine-weather road readback and isolated native saved-course format validation.
-- Release gates remain owner gameplay, installation, material quality, traffic and performance; no new public game package or version tag. v0.1.1-preview remains the downloadable source preview.
+- Test scope was local; this checkpoint did not establish complete gameplay, installation, material quality, traffic or performance. No new public game package or version tag. v0.1.1-preview remains the downloadable source preview.
 
 
 ## Development status update - 29 December 2026 (documentation only)
@@ -44,4 +52,4 @@ First clean public source/developer export, separate from private research histo
 - Performance fixes: hash-set duplicate detection, atomic status JSON and candidate-byte alias scanning without dropping ownership checks.
 - Original-code GPL-3.0-or-later license, attribution, installation limitations and clean-upstream integration helper.
 
-No public player binary, fresh-machine gameplay guarantee, active set evaluator, Divine/Ethereal progression, final UI art, paid rerolls/selling, camera orbit or full pause replacement. No game/BIOS/VIP/car files, private evidence/history or generated game-byte guard headers are included.
+This tag contains source and tools, not a public player binary or a fresh-machine gameplay guarantee. No game/BIOS/VIP/car files, private evidence/history or generated game-byte guard headers are included.
