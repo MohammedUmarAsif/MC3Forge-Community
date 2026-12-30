@@ -20,15 +20,33 @@ MC3Forge is an independent loot and equipment project for the PS2 version of **M
 
 The public download contains source and developer tools. It requires a compatible custom PCSX2 build and your own supported game, BIOS, and VIP inputs. V2 is in development. Its screenshot above is a preview, and there is no v2 player package yet.
 
-## Development status: 29 December 2026
+## Gold Experience: pre-V1 development checkpoint (30 December 2026)
 
-The public download is still the **v0.1.1 source preview** for the setup above. The separate Gold Experience experiments target VIP 2.0-C and are **not included in this download**.
+The public download remains **v0.1.1-preview**, a source/developer preview targeting VIP 1.1-A. The current private Gold Experience native candidate targets **VIP 2.0-C**; it is **not a downloadable release or installer yet**.
 
-- **Career:** A new additive rival appeared naturally, led the player to its race and started the event. Full named-rival victory, its special reward and end-to-end progression are still being qualified.
-- **Cars:** An additive car loaded and raced; paint, wheels and carbon hood were observed. Material, trim, UV and body-part quality are unfinished. Some native modular parts appeared, but fit and selector/material behavior remain under test.
-- **Maps:** New race paths and a roof ramp were driven. Road texture visibility, widths, safe landings, traffic and performance remain release blockers. Connected-city travel is a research target, not a released feature.
-- **Authoring:** A local rival/car authoring tool is being expanded around an explicit vehicle registry, portable saved presets and validated native race recipes.
-- **Experimental PC engine:** A separate Rust driving slice is being developed for performance and mod-friendly interfaces. It is not a Midnight Club recompilation or a public standalone game.
+![Gold Experience Career Journal preview showing Bishop's actual earnable reward family and original rival contacts](docs/images/gold-experience-career-journal-preview.png)
+
+*Original native overlay, rendered offline. The reward requirements are visible, earned and locked states are distinguished, and an unobserved city remains unknown. This is not a recording of a completed Career race.*
+
+![Gold Experience Forge preview showing a blueprint's exact price, material requirements and rarity odds](docs/images/gold-experience-forge-preview.png)
+
+*Controlled test inventory used to show the three-column Forge view and the cost/odds before confirmation; not a player's earned inventory.*
+
+![Original graphical cues for the Earth Roar and Torque Relay techniques](docs/images/gold-experience-technique-feedback-preview.png)
+
+*Original feedback artwork, rendered by the host. Real native race performance and ability feel remain to be playtested.*
+
+### What is being qualified
+
+| Area | Latest evidence | Still required |
+|---|---|---|
+| Career and Forge | Controlled native reward/fit/craft/cold-reopen tests, original stock contact journal, material odds and blueprint requirements. Five interrupted paid-transaction recovery boundaries and inventory/refusal controls qualified in disposable copies. | Legitimate owner win, payout, Forge, and save/reopen; no additional custom rival retirement until stock flag capacity is safe. |
+| Cars | Owner previously loaded an additive car and raced. 145 original registry bodies decoded for the private Garage preview; separate Maxima profile and two alternate Zonda spoiler designs have offline native geometry/binding checks. | In-game material, fit, lighting, LOD and compatible fleet tests; Zonda alternatives not installed. |
+| Maps and courses | Rooftop routes and ramps previously had playable sections. Ground-route package read back across nine weather variants; course editor export and isolated saved-card round-trip verified offline. | Native road visibility, traffic, collision, comparative frame time and memory; new course and city connections not installed or claimed playable. |
+| Creator tools | Local shared car presets and compatible module choices; separate verified saved-course data. | Runtime integration and safe optional-package installation/rollback. |
+| Separate PC research | Independent original-code Rust and engine research are separate workstreams. | Not a released full game or recompilation. |
+
+The next public release should follow a genuine end-to-end stock-compatible Career pilot and a reliable own-copy installation path. We are prioritizing the complete playable reward loop over expanding an untested roster or city network.
 
 ### Direction
 

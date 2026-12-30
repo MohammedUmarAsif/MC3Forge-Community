@@ -1,4 +1,11 @@
 # Changelog
+## Gold Experience pre-V1 development checkpoint - 30 December 2026 (documentation only)
+
+- Added original Career Journal, Forge and technique feedback previews from controlled native renderer tests.
+- Documented the original-stock progression proof boundary, exactly-once paid Forge recovery and actual blueprint/rarity requirements.
+- Recorded 145-body authoring, separate Maxima/Zonda fit evidence, nine-weather road readback and isolated native saved-course format validation.
+- Release gates remain owner gameplay, installation, material quality, traffic and performance; no new public game package or version tag. v0.1.1-preview remains the downloadable source preview.
+
 
 ## Development status update - 29 December 2026 (documentation only)
 
